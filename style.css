@@ -1,0 +1,90 @@
+*{
+    padding: o;
+    margin: o;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(243, 234, 234);
+    font-size: 30px;
+    box-sizing: border-box;
+}
+body{
+    background-image: linear-gradient( rgb(2, 2, 2), rgba(65, 67, 77, 0.363));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.contenar{
+    width: 50%;
+    height: 90%;
+    background-color: rgb(47, 47, 56);
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 5px solid rgb(206, 209, 50);
+}
+input{
+    border-radius: 20px;
+    height: 60px;
+    width: 70%;
+    padding: 20px;
+    margin: 10px;
+    font-size: 30px;
+    color: rgb(250, 247, 247);
+     background-color: transparent;
+     border: 3px solid  rgb(206, 209, 50);
+}
+button{
+    color: rgb(245, 243, 243);
+    width: 50%;
+    height: 10%;
+    border-radius: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+     background-color: transparent;
+     border: 3px solid  rgb(206, 209, 50);
+}
+button:hover{
+    color: #c5f710;
+    font-size: 40px;
+}
+h1{
+    font-size: 60px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(206, 209, 50);
+}
+#list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(206, 209, 50);
+    padding: 10px 5px;
+    margin: 8px 0;
+    border-radius: 12px;
+    list-style: none;
+   
+}
+.expense-details{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    color: rgb(0, 0, 0);
+}
+.delete-btn{
+    background-color: rgb(206, 209, 50);
+    color: rgb(253, 252, 252);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.delete-btn:hover{
+    background: rgb(243, 230, 230);
+    color: #0a0a0a;
+    transform: scale(1.05);
+}
